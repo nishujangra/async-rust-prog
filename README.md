@@ -12,7 +12,18 @@ Learning async Rust with [Tokio](https://tokio.rs), one small tutorial at a time
 | [tut-04](tut-04) | Message passing | `mpsc` channels, `std` vs `tokio` |
 | [tut-05](tut-05) | Read files asynchronously | `tokio::fs`, `AsyncReadExt` |
 | [tut-06](tut-06) | Write files asynchronously | `AsyncWriteExt`, `write_all` |
-| [tut-07](tut-07) | Framing | `FramedWrite`, `LinesCodec`, `Sink` |
+| [tut-07](tut-07) | Framing (write) | `FramedWrite`, `LinesCodec`, `Sink` |
+| [tut-08](tut-08) | Framing (read) | `FramedRead`, `Decoder`, `Stream` |
+| [tut-09](tut-09) | Sleep | `tokio::time::sleep` vs `std::thread::sleep` |
+| [tut-10](tut-10) | Timeout | `tokio::time::timeout`, cancellation |
+| [tut-11](tut-11) | Ticker | `interval`, `MissedTickBehavior` |
+| [tut-12](tut-12) | Custom future | `Future`, `poll`, `Waker` |
+| [tut-13](tut-13) | Signal between tasks | `Notify`, `join!` |
+| [tut-14](tut-14) | Race futures | `select!` |
+| [tut-15](tut-15) | One-time message | `oneshot` channel |
+| [tut-16](tut-16) | Streams | `Stream`, `StreamExt`, `tokio-stream` |
+| [tut-17](tut-17) | Manual runtime | `Builder`, `block_on`, runtime flavors |
+| [tut-18](tut-18) | Graceful shutdown | `signal::ctrl_c` |
 
 ## Run
 
