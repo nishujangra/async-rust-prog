@@ -26,7 +26,7 @@ async fn main() {
 
     // thread::park();
 
-        let waiter = task::spawn(async move {
+    let waiter = task::spawn(async move {
         println!("wait for notification");
         notify_clone.notified().await;
         println!("Received a notification");
