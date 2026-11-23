@@ -24,6 +24,11 @@ Learning async Rust with [Tokio](https://tokio.rs), one small tutorial at a time
 | [tut-16](tut-16) | Streams | `Stream`, `StreamExt`, `tokio-stream` |
 | [tut-17](tut-17) | Manual runtime | `Builder`, `block_on`, runtime flavors |
 | [tut-18](tut-18) | Graceful shutdown | `signal::ctrl_c` |
+| [tut-19](tut-19) | Cancel tasks cooperatively | `CancellationToken`, `select!` |
+| [tut-20](tut-20) | Wait for many tasks | `TaskTracker`, `close`, `wait` |
+| [tut-21](tut-21) | Testing async code | `#[tokio::test]`, paused time |
+| [tut-22](tut-22) | Build a mini runtime | executor, `Waker`, `ArcWake` |
+| [tut-23](tut-23) | One-time async init | `OnceCell`, `get_or_init` |
 
 ## Run
 
