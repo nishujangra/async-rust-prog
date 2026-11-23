@@ -1,0 +1,7 @@
+[package]
+name = "tut-22"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+futures = "0.3.34"

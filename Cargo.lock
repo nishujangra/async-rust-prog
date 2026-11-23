@@ -476,7 +476,7 @@ dependencies = [
 name = "tut-22"
 version = "0.1.0"
 dependencies = [
- "tokio",
+ "futures",
 ]
 
 [[package]]
